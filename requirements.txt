@@ -1,0 +1,13 @@
+opencv-python
+opencv-python-headless  
+numpy
+mediapipe   
+imutils       
+streamlit
+fastAPI
+streamlit
+scikit-learn
+pandas
+joblib
+ipykernel
+seaborn
